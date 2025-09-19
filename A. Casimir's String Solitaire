@@ -1,0 +1,13 @@
+t = int(input())
+
+for _ in range(t):
+    word = input()
+    input_map = {"A":0, "B":0, "C":0}
+
+    for char in word:
+        input_map[char] +=1
+
+    if (input_map["A"] + input_map["C"]) == input_map["B"]:
+        print("YES")
+    else:
+        print("NO")
